@@ -1,0 +1,713 @@
+<mxfile host="Electron" agent="cursor" pages="5">
+  <diagram id="c4-level-1" name="C4 Level 1">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="C4 Level 1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="700" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" value="Three people stand outside the system. The classification system is the one system." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="1100" height="28" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Uploader" c4Type="Person" c4Description="Brings the product write-up, the architecture notes, and the model or data descriptions." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="uploader">
+          <mxCell style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];" vertex="1" parent="1">
+            <mxGeometry x="160" y="140" width="220" height="180" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Reviewer" c4Type="Person" c4Description="Sees only open cases." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="reviewer">
+          <mxCell style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];" vertex="1" parent="1">
+            <mxGeometry x="1100" y="140" width="220" height="180" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Classification system" c4Type="Software System" c4Description="Stores the files. Extracts a profile. Runs the procedure. Keeps the evidence. Shows the result. Does not file with a regulator. Does not ask the uploader to accept the label." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="system">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1" parent="1">
+            <mxGeometry x="360" y="460" width="760" height="200" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Clause maintainer" c4Type="Person" c4Description="Never sees a product file." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="maintainer">
+          <mxCell style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];" vertex="1" parent="1">
+            <mxGeometry x="630" y="800" width="220" height="180" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Submits product documents. Reads the recorded result." label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="e-up">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.22;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="uploader" target="system">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Confirms or overrides an open case only." label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="e-rev">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.78;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="reviewer" target="system">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Publishes a clause-set version." label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="e-main">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="maintainer" target="system">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="c4-level-2" name="C4 Level 2">
+    <mxGraphModel dx="1382" dy="826" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1640" pageHeight="1960" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;fontColor=#333333;" value="C4 Level 2" vertex="1">
+          <mxGeometry height="36" width="700" x="40" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;fontColor=#666666;" value="Ingestion stores the files. Profile calls the model once. The web application and the backoffice do not call the model, and they do not choose a tier." vertex="1">
+          <mxGeometry height="48" width="1100" x="40" y="64" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Uploader" c4Type="Person" c4Description="Submits the files." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="uploader">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];" vertex="1">
+            <mxGeometry height="170" width="200" x="100" y="130" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Web application" c4Type="Container" c4Description="Shows each trace step as a sentence, with the label, the flags, and the duty date, or “with the reviewer” and no label. Reads the evidence bundle. Does not set a tier." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="web">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="200" width="320" x="40" y="380" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Ingestion" c4Type="Container" c4Description="Parser and object storage. Stores the bytes. Accepts English PDF and Markdown. Emits files uploaded. Does not call the model. Does not emit a label." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="ingestion">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="200" width="320" x="440" y="380" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Profile" c4Type="Container" c4Description="Profile builder and profile database. One call to the private model. Saves the profile, then emits profile created. Does not see the clause store. Does not emit a label." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="profile">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="200" width="400" x="820" y="380" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Private model" c4Type="Software System" c4Description="Facts only. Called once. Unknown stays unknown." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="model">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="200" width="280" x="1280" y="380" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="backoffice" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;arcSize=4;fillColor=#F4FAFD;strokeColor=#23A2D9;fontColor=#0E7DAD;align=left;verticalAlign=top;spacingLeft=14;spacingTop=8;fontSize=16;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="&lt;font color=&quot;#0E7DAD&quot; style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;Backoffice&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px&quot; color=&quot;#5C7C8A&quot;&gt;[Container] Two parts. Different access.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="340" width="1160" x="40" y="1320" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Review workspace" c4Type="Container" c4Description="Reviewer access. Open cases only. Shows each trace step as a sentence, with the quotes, the gap, and the question. A missing file goes back to ingestion. A new pattern does not become a rule here." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="review">
+          <mxCell parent="backoffice" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="240" width="520" x="24" y="70" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Clause store" c4Type="Container" c4Description="Maintainer access. No product file. Version 2024-1689-amended-2026-1744@2026-07-27. Publishing a version does not rewrite old bundles." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="store">
+          <mxCell parent="backoffice" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="240" width="530" x="590" y="70" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Evidence bundle" c4Type="Container" c4Description="A case database holds the profile, the traces, and the case records. No product name. An automatic draft or an open case. A new version leaves the bundle as it was recorded." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="evidence">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="200" width="400" x="760" y="720" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Reviewer" c4Type="Person" c4Description="Sees only open cases." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="reviewer">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];" vertex="1">
+            <mxGeometry height="170" width="200" x="224" y="1780" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Decision procedure" c4Type="Container" c4Description="A fixed order. Out of scope stops the pass. In scope, every later check runs. No model call. Writes the trace. Does not write the prose." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="decision">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="200" width="400" x="760" y="1060" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Clause maintainer" c4Type="Person" c4Description="Never sees a product file." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="maintainer">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];" vertex="1">
+            <mxGeometry height="170" width="200" x="795" y="1780" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Submits the files" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="e-submit">
+          <mxCell edge="1" parent="1" source="uploader" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="web">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="files" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="e-files">
+          <mxCell edge="1" parent="1" source="web" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="ingestion">
+            <mxGeometry relative="1" x="-0.015" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="files uploaded" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="e-uploaded">
+          <mxCell edge="1" parent="1" source="ingestion" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;dashPattern=8 5;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="profile">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="one call" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="e-onecall">
+          <mxCell edge="1" parent="1" source="profile" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=1;exitY=0.35;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;" target="model">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="profile created" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="e-profile">
+          <mxCell edge="1" parent="1" source="profile" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;dashPattern=8 5;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="evidence">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="read" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="e-read">
+          <mxCell edge="1" parent="1" source="web" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="evidence">
+            <mxGeometry relative="1" x="0.0486" as="geometry">
+              <mxPoint x="990" y="790" as="sourcePoint" />
+              <mxPoint x="680" y="750" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="append decision" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="e-append">
+          <mxCell edge="1" parent="1" source="review" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;" target="evidence">
+            <mxGeometry relative="1" x="0.0628" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Confirms or overrides" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="e-cases">
+          <mxCell edge="1" parent="1" source="reviewer" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="review">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="trace" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="e-trace">
+          <mxCell edge="1" parent="1" source="decision" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="evidence">
+            <mxGeometry relative="1" x="0.0571" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="clauses" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="e-clauses">
+          <mxCell edge="1" parent="1" source="store" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="decision">
+            <mxGeometry relative="1" x="-0.5042" as="geometry">
+              <Array as="points">
+                <mxPoint x="895" y="1350" />
+                <mxPoint x="960" y="1350" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Publishes a clause-set version" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="e-publish">
+          <mxCell edge="1" parent="1" source="maintainer" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="store">
+            <mxGeometry relative="1" x="0.1867" as="geometry">
+              <Array as="points" />
+              <mxPoint x="1010" y="1740" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="invoke" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="YRoTsLBZwRcD6kXi56c0-1">
+          <mxCell edge="1" parent="1" source="evidence" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryPerimeter=0;" target="decision">
+            <mxGeometry relative="1" x="-0.2406" as="geometry">
+              <mxPoint x="970" y="1070" as="sourcePoint" />
+              <mxPoint x="970" y="930" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="c4-components" name="Components">
+    <mxGraphModel dx="2879" dy="1721" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2760" pageHeight="2560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;fontColor=#333333;" value="Components" vertex="1">
+          <mxGeometry height="36" width="700" x="40" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;fontColor=#666666;" value="The backoffice holds the review workspace and the clause store. Profile calls the model once. The web application only reads the bundle." vertex="1">
+          <mxGeometry height="28" width="1600" x="40" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="b-web" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;arcSize=4;fillColor=#F4FAFD;strokeColor=#23A2D9;fontColor=#0E7DAD;align=left;verticalAlign=top;spacingLeft=14;spacingTop=8;fontSize=16;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="&lt;font color=&quot;#0E7DAD&quot; style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;Web application&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px&quot; color=&quot;#5C7C8A&quot;&gt;[Container]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="560" width="420" x="40" y="340" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Upload page" c4Type="Component" c4Description="Accepts the files." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Upload page&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Component]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Accepts the files.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-upload">
+          <mxCell parent="b-web" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#85BBF0;fontColor=#ffffff;align=center;arcSize=8;strokeColor=#5EA8D6;metaEdit=1;spacing=8;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="220" width="250" x="85" y="90" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Result page" c4Type="Component" c4Description="Shows each trace step as a sentence. A draft, or “with the reviewer” and no label. Does not set a tier. Does not call the model." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Result page&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Component]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Shows each trace step as a sentence. A draft, or “with the reviewer” and no label. Does not set a tier. Does not call the model.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-result">
+          <mxCell parent="b-web" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#85BBF0;fontColor=#ffffff;align=center;arcSize=8;strokeColor=#5EA8D6;metaEdit=1;spacing=8;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="220" width="250" x="85" y="330" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="b-ing" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;arcSize=4;fillColor=#F4FAFD;strokeColor=#23A2D9;fontColor=#0E7DAD;align=left;verticalAlign=top;spacingLeft=14;spacingTop=8;fontSize=16;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="&lt;font color=&quot;#0E7DAD&quot; style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;Ingestion&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px&quot; color=&quot;#5C7C8A&quot;&gt;[Container]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="560" width="680" x="500" y="340" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Object storage" c4Type="Store" c4Description="Holds the uploaded bytes." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Object storage&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Store]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Holds the uploaded bytes.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-store">
+          <mxCell parent="b-ing" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="220" width="250" x="40" y="170" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Parser" c4Type="Component" c4Description="English PDF and Markdown." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Parser&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Component]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;English PDF and Markdown.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-parser">
+          <mxCell parent="b-ing" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#85BBF0;fontColor=#ffffff;align=center;arcSize=8;strokeColor=#5EA8D6;metaEdit=1;spacing=8;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="220" width="250" x="390" y="170" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="b-prof" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;arcSize=4;fillColor=#F4FAFD;strokeColor=#23A2D9;fontColor=#0E7DAD;align=left;verticalAlign=top;spacingLeft=14;spacingTop=8;fontSize=16;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="&lt;font color=&quot;#0E7DAD&quot; style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;Profile&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px&quot; color=&quot;#5C7C8A&quot;&gt;[Container]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="560" width="630" x="1311" y="340" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Profile builder" c4Type="Component" c4Description="Saves the profile in the profile database, then emits profile created. Does not see the clause store. Does not emit a label." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Profile builder&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Component]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Saves the profile in the profile database, then emits profile created. Does not see the clause store. Does not emit a label.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-builder">
+          <mxCell parent="b-prof" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#85BBF0;fontColor=#ffffff;align=center;arcSize=8;strokeColor=#5EA8D6;metaEdit=1;spacing=8;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="220" width="250" x="40" y="170" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Profile database" c4Type="Store" c4Description="Persistence for the profile the builder keeps. No product name." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Profile database&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Store]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Persistence for the profile the builder keeps. No product name.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-pdb">
+          <mxCell parent="b-prof" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="220" width="250" x="340" y="170" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="saves the profile" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;saves the profile&lt;/b&gt;&lt;/div&gt;" id="e-psave">
+          <mxCell edge="1" parent="b-prof" source="c-builder" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=1;exitY=0.65;exitDx=0;exitDy=0;entryX=0;entryY=0.55;entryDx=0;entryDy=0;" target="c-pdb">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="b-evi" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;arcSize=4;fillColor=#F4FAFD;strokeColor=#23A2D9;fontColor=#0E7DAD;align=left;verticalAlign=top;spacingLeft=14;spacingTop=8;fontSize=16;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="&amp;nbsp; " vertex="1">
+          <mxGeometry height="440" width="1540" x="40" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="B-skncXmk1pfTsSHXhPe-7" edge="1" parent="b-evi" source="c-case" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=14;endSize=14;strokeColor=#828282;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=#404040;labelBackgroundColor=#ffffff;elbow=vertical;jumpStyle=arc;jumpSize=12;endArrow=blockThin;endFill=1;" target="c-db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B-skncXmk1pfTsSHXhPe-9" connectable="0" parent="B-skncXmk1pfTsSHXhPe-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=12;fontColor=#404040;labelBackgroundColor=#ffffff;fontStyle=1" value="updates" vertex="1">
+          <mxGeometry relative="1" x="0.3088" y="1" as="geometry">
+            <mxPoint x="-21" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Open case" c4Type="Component" c4Description="An automatic draft, or an open case. The label is withheld while it is open." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Open case&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Component]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;An automatic draft, or an open case. The label is withheld while it is open.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-case">
+          <mxCell parent="b-evi" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#85BBF0;fontColor=#ffffff;align=center;arcSize=8;strokeColor=#5EA8D6;metaEdit=1;spacing=8;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="220" width="250" x="85" y="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Trace" c4Type="Component" c4Description="Each step: rule id, fields, values, result." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Trace&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Component]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Each step: rule id, fields, values, result.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-trace">
+          <mxCell parent="b-evi" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#85BBF0;fontColor=#ffffff;align=center;arcSize=8;strokeColor=#5EA8D6;metaEdit=1;spacing=8;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="220" width="250" x="770" y="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Profile" c4Type="Component" c4Description="Kept by the profile builder. Stays if the pass fails. Quotes, unknowns, and pattern notes." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Profile&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Component]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Kept by the profile builder. Stays if the pass fails. Quotes, unknowns, and pattern notes.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-profile">
+          <mxCell parent="b-evi" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#85BBF0;fontColor=#ffffff;align=center;arcSize=8;strokeColor=#5EA8D6;metaEdit=1;spacing=8;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="220" width="250" x="1140" y="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Case database" c4Type="Store" c4Description="Persistence for the profile, the traces, and the case records. No product name." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Case database&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Store]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Persistence for the profile, the traces, and the case records. No product name.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-db">
+          <mxCell parent="b-evi" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="220" width="250" x="400" y="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="updates" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;updates&lt;/b&gt;&lt;/div&gt;" id="B-skncXmk1pfTsSHXhPe-6">
+          <mxCell edge="1" parent="b-evi" source="c-trace" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="c-db">
+            <mxGeometry relative="1" x="0.3156" as="geometry">
+              <mxPoint y="-14" as="offset" />
+              <mxPoint x="1428" y="230" as="sourcePoint" />
+              <mxPoint x="720" y="260" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="b-pro" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;arcSize=4;fillColor=#F4FAFD;strokeColor=#23A2D9;fontColor=#0E7DAD;align=left;verticalAlign=top;spacingLeft=14;spacingTop=8;fontSize=16;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="&lt;font color=&quot;#0E7DAD&quot; style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;Decision procedure&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px&quot; color=&quot;#5C7C8A&quot;&gt;[Container]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="430" width="1000" x="1680" y="1000" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Ordered pass" c4Type="Component" c4Description="Scope, role, banned use, high-risk, transparency, general-purpose flag, leftover low risk. Once in scope, every later check runs. The strictest result wins." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Ordered pass&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Component]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Scope, role, banned use, high-risk, transparency, general-purpose flag, leftover low risk. Once in scope, every later check runs. The strictest result wins.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-pass">
+          <mxCell parent="b-pro" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#85BBF0;fontColor=#ffffff;align=center;arcSize=8;strokeColor=#5EA8D6;metaEdit=1;spacing=8;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="220" width="250" x="80" y="110" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Trace writer" c4Type="Component" c4Description="Writes each step. Does not write the prose." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Trace writer&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Component]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Writes each step. Does not write the prose.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-writer">
+          <mxCell parent="b-pro" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#85BBF0;fontColor=#ffffff;align=center;arcSize=8;strokeColor=#5EA8D6;metaEdit=1;spacing=8;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="220" width="250" x="560" y="110" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="b-back" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;arcSize=4;fillColor=#F4FAFD;strokeColor=#0E7DAD;fontColor=#0E7DAD;align=left;verticalAlign=top;spacingLeft=14;spacingTop=8;fontSize=16;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="&lt;font color=&quot;#0E7DAD&quot; style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;Backoffice&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px&quot; color=&quot;#5C7C8A&quot;&gt;[Container] Two parts. Different access.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="560" width="1460" x="40" y="1720" as="geometry" />
+        </mxCell>
+        <mxCell id="b-cla" parent="b-back" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;arcSize=4;fillColor=#F4FAFD;strokeColor=#23A2D9;fontColor=#0E7DAD;align=left;verticalAlign=top;spacingLeft=14;spacingTop=8;fontSize=16;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="&lt;font color=&quot;#0E7DAD&quot; style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;Clause store&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px&quot; color=&quot;#5C7C8A&quot;&gt;[Part · maintainer access]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="470" width="620" x="790" y="64" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Current clause set" c4Type="Component" c4Description="Version 2024-1689-amended-2026-1744@2026-07-27. Id, citation, date, fields. Effect is a label, a flag, or a stop." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Current clause set&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Component]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Version 2024-1689-amended-2026-1744@2026-07-27. Id, citation, date, fields. Effect is a label, a flag, or a stop.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-set">
+          <mxCell parent="b-cla" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#85BBF0;fontColor=#ffffff;align=center;arcSize=8;strokeColor=#5EA8D6;metaEdit=1;spacing=8;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="220" width="250" x="30" y="140" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Coverage list" c4Type="Component" c4Description="Triggers this version may clear." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Coverage list&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Component]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Triggers this version may clear.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-cover">
+          <mxCell parent="b-cla" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#85BBF0;fontColor=#ffffff;align=center;arcSize=8;strokeColor=#5EA8D6;metaEdit=1;spacing=8;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="220" width="250" x="320" y="140" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="coverage" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;coverage&lt;/b&gt;&lt;/div&gt;" id="e-cover">
+          <mxCell edge="1" parent="b-cla" source="c-set" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=1;exitY=0.48333333333333334;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="c-cover">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="b-rev" parent="b-back" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 6;arcSize=4;fillColor=#F4FAFD;strokeColor=#23A2D9;fontColor=#0E7DAD;align=left;verticalAlign=top;spacingLeft=14;spacingTop=8;fontSize=16;strokeWidth=2;container=1;collapsible=0;recursiveResize=0;" value="&lt;font color=&quot;#0E7DAD&quot; style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;Review workspace&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size: 12px&quot; color=&quot;#5C7C8A&quot;&gt;[Part · reviewer access]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="470" width="730" x="24" y="64" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Case view" c4Type="Component" c4Description="Shows each trace step as a sentence, with the quotes, the gap, and the question." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Case view&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Component]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Shows each trace step as a sentence, with the quotes, the gap, and the question.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-view">
+          <mxCell parent="b-rev" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#85BBF0;fontColor=#ffffff;align=center;arcSize=8;strokeColor=#5EA8D6;metaEdit=1;spacing=8;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="220" width="250" x="61" y="140" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Decision" c4Type="Component" c4Description="Confirm or override, with a reason. A new pattern is not a rule here." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Decision&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Component]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Confirm or override, with a reason. A new pattern is not a rule here.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-decide">
+          <mxCell parent="b-rev" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#85BBF0;fontColor=#ffffff;align=center;arcSize=8;strokeColor=#5EA8D6;metaEdit=1;spacing=8;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="220" width="250" x="400" y="140" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Private model" c4Type="Software System" c4Description="Facts only. Called once. Unknown stays unknown." label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;Private model&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Software System]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;Facts only. Called once. Unknown stays unknown.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="c-model">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=8;strokeColor=#736782;metaEdit=1;spacing=8;verticalAlign=middle;" vertex="1">
+            <mxGeometry height="200" width="270" x="1990" y="520" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Uploader" c4Type="Person" c4Description="Submits the files." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;Uploader&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Person]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;Submits the files.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="p-up">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];" vertex="1">
+            <mxGeometry height="120" width="170" x="165" y="96" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Reviewer" c4Type="Person" c4Description="Sees only open cases." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;Reviewer&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Person]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;Sees only open cases.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="p-rev">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];" vertex="1">
+            <mxGeometry height="120" width="190" x="494" y="2340" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Clause maintainer" c4Type="Person" c4Description="Never sees a product file." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;Clause maintainer&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[Person]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;Never sees a product file.&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" id="p-main">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];" vertex="1">
+            <mxGeometry height="120" width="190" x="890" y="2340" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Submits the files" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;Submits the files&lt;/b&gt;&lt;/div&gt;" id="e-submit">
+          <mxCell edge="1" parent="1" source="p-up" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c-upload">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="files" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;files&lt;/b&gt;&lt;/div&gt;" id="e-files">
+          <mxCell edge="1" parent="1" source="c-upload" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="c-parser">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="480" y="540" />
+                <mxPoint x="480" y="780" />
+                <mxPoint x="1015" y="780" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="stores the bytes" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;stores the bytes&lt;/b&gt;&lt;/div&gt;" id="e-bytes">
+          <mxCell edge="1" parent="1" source="c-parser" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="c-store">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="files uploaded event" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;file uploaded event&lt;/b&gt;&lt;/div&gt;" id="e-text">
+          <mxCell edge="1" parent="1" source="c-parser" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;dashPattern=8 5;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="c-builder">
+            <mxGeometry relative="1" x="0.0427" y="10" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="1231" y="586.9999999999998" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="one call" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;one call&lt;/b&gt;&lt;/div&gt;" id="e-call">
+          <mxCell edge="1" parent="1" source="c-builder" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.2;entryY=0;entryDx=0;entryDy=0;" target="c-model">
+            <mxGeometry relative="1" x="0.1959" as="geometry">
+              <Array as="points">
+                <mxPoint x="1538.5" y="450" />
+                <mxPoint x="2044" y="450" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="reads the current set" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;reads the current set&lt;/b&gt;&lt;/div&gt;" id="e-clauses">
+          <mxCell edge="1" parent="1" source="c-pass" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c-set">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint y="-8" as="offset" />
+              <Array as="points">
+                <mxPoint x="1885" y="1620" />
+                <mxPoint x="985" y="1620" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="each step" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;each step&lt;/b&gt;&lt;/div&gt;" id="e-outcome">
+          <mxCell edge="1" parent="1" source="c-pass" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5178571428571429;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="c-writer">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="writes the trace" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;writes the trace&lt;/b&gt;&lt;/div&gt;" id="e-trace">
+          <mxCell edge="1" parent="1" source="c-writer" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="c-trace">
+            <mxGeometry relative="1" x="0.5988" as="geometry">
+              <Array as="points">
+                <mxPoint x="2365" y="1525" />
+                <mxPoint x="935" y="1525" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="reads only" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;reads only&lt;/b&gt;&lt;/div&gt;" id="e-read">
+          <mxCell edge="1" parent="1" source="c-result" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c-case">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="appends the decision" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;appends the decision&lt;/b&gt;&lt;/div&gt;" id="e-append">
+          <mxCell edge="1" parent="1" source="c-decide" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="c-case">
+            <mxGeometry relative="1" x="0.1993" as="geometry">
+              <mxPoint y="-12" as="offset" />
+              <Array as="points">
+                <mxPoint x="589" y="1580" />
+                <mxPoint x="312.5" y="1580" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Confirms or overrides" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;Confirms or overrides&lt;/b&gt;&lt;/div&gt;" id="e-reviewer">
+          <mxCell edge="1" parent="1" source="p-rev" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="c-decide">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="publishes a version" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;publishes a version&lt;/b&gt;&lt;/div&gt;" id="e-publish">
+          <mxCell edge="1" parent="1" source="p-main" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="c-set">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint y="-16" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="B-skncXmk1pfTsSHXhPe-1" edge="1" parent="1" source="c-profile" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=14;endSize=14;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#828282;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontColor=#404040;labelBackgroundColor=#ffffff;elbow=vertical;jumpStyle=arc;jumpSize=12;endArrow=blockThin;endFill=1;" target="c-pass">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B-skncXmk1pfTsSHXhPe-2" connectable="0" parent="B-skncXmk1pfTsSHXhPe-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=light-dark(#000000,#B6B6B6);fontStyle=1;fontSize=12;labelBackgroundColor=#ffffff;" value="invoke" vertex="1">
+          <mxGeometry relative="1" x="-0.0256" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" c4Description="saves" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;saves&lt;/b&gt;&lt;/div&gt;" id="e-db">
+          <mxCell edge="1" parent="1" source="c-profile" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="c-db">
+            <mxGeometry relative="1" x="-0.0875" as="geometry">
+              <mxPoint y="-14" as="offset" />
+              <Array as="points">
+                <mxPoint x="1305" y="1050" />
+                <mxPoint x="565" y="1050" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="profile created event" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;profile created event&lt;/b&gt;&lt;/div&gt;" id="e-start">
+          <mxCell edge="1" parent="1" source="c-builder" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;dashPattern=8 5;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="c-profile">
+            <mxGeometry relative="1" x="-0.0583" as="geometry">
+              <Array as="points">
+                <mxPoint x="1476" y="945" />
+                <mxPoint x="1367.5" y="945" />
+              </Array>
+              <mxPoint x="1396" y="1110" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="open cases" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;open cases&lt;/b&gt;&lt;/div&gt;" id="B-skncXmk1pfTsSHXhPe-10">
+          <mxCell edge="1" parent="1" source="c-view" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=12;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="c-case">
+            <mxGeometry relative="1" x="0.2065" as="geometry">
+              <Array as="points">
+                <mxPoint x="250" y="1924" />
+              </Array>
+              <mxPoint x="-80" y="2120" as="sourcePoint" />
+              <mxPoint x="-80" y="1880.0000000000005" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="sequence" name="Sequence">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1640" pageHeight="1120" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sq-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=22;fontStyle=1;fontColor=#333333;" value="Sequence — upload to final result" vertex="1">
+          <mxGeometry height="36" width="800" x="40" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="sq-life-0" edge="1" parent="1" style="endArrow=none;dashed=1;dashPattern=2 3;html=1;strokeColor=#B7C6CE;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="100" as="sourcePoint" />
+            <mxPoint x="120" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-life-1" edge="1" parent="1" style="endArrow=none;dashed=1;dashPattern=2 3;html=1;strokeColor=#B7C6CE;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="100" as="sourcePoint" />
+            <mxPoint x="320" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-life-2" edge="1" parent="1" style="endArrow=none;dashed=1;dashPattern=2 3;html=1;strokeColor=#B7C6CE;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="100" as="sourcePoint" />
+            <mxPoint x="520" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-life-3" edge="1" parent="1" style="endArrow=none;dashed=1;dashPattern=2 3;html=1;strokeColor=#B7C6CE;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="100" as="sourcePoint" />
+            <mxPoint x="720" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-life-4" edge="1" parent="1" style="endArrow=none;dashed=1;dashPattern=2 3;html=1;strokeColor=#B7C6CE;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="100" as="sourcePoint" />
+            <mxPoint x="920" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-life-5" edge="1" parent="1" style="endArrow=none;dashed=1;dashPattern=2 3;html=1;strokeColor=#B7C6CE;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="100" as="sourcePoint" />
+            <mxPoint x="1120" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-life-6" edge="1" parent="1" style="endArrow=none;dashed=1;dashPattern=2 3;html=1;strokeColor=#B7C6CE;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1320" y="100" as="sourcePoint" />
+            <mxPoint x="1320" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-life-7" edge="1" parent="1" style="endArrow=none;dashed=1;dashPattern=2 3;html=1;strokeColor=#B7C6CE;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1520" y="100" as="sourcePoint" />
+            <mxPoint x="1520" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-loop" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=6 4;fillColor=#FFF8E8;strokeColor=#C4A35A;align=left;verticalAlign=top;spacingLeft=10;spacingTop=6;fontSize=13;fontStyle=1;fontColor=#6B5420;" value="loop — each clause" vertex="1">
+          <mxGeometry height="230" width="280" x="1080" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="sq-box-0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;" value="Uploader" vertex="1">
+          <mxGeometry height="56" width="160" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sq-box-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#85BBF0;strokeColor=#0E7DAD;fontColor=#ffffff;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;" value="Parser" vertex="1">
+          <mxGeometry height="56" width="160" x="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sq-box-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#85BBF0;strokeColor=#0E7DAD;fontColor=#ffffff;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;" value="Profile builder" vertex="1">
+          <mxGeometry height="56" width="160" x="440" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sq-box-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#8C8496;strokeColor=#736782;fontColor=#ffffff;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;" value="Private model" vertex="1">
+          <mxGeometry height="56" width="160" x="640" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sq-box-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#85BBF0;strokeColor=#0E7DAD;fontColor=#ffffff;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;" value="Profile" vertex="1">
+          <mxGeometry height="56" width="160" x="840" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sq-box-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#85BBF0;strokeColor=#0E7DAD;fontColor=#ffffff;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;" value="Ordered pass" vertex="1">
+          <mxGeometry height="56" width="160" x="1040" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sq-box-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#85BBF0;strokeColor=#0E7DAD;fontColor=#ffffff;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;" value="Trace writer" vertex="1">
+          <mxGeometry height="56" width="160" x="1240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sq-box-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#85BBF0;strokeColor=#0E7DAD;fontColor=#ffffff;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;" value="Trace" vertex="1">
+          <mxGeometry height="56" width="160" x="1440" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sq-m-150" edge="1" parent="1" style="endArrow=blockThin;endFill=1;html=1;fontSize=12;fontColor=#333333;strokeWidth=1;strokeColor=#4A4A4A;labelBackgroundColor=#ffffff;rounded=0;verticalAlign=bottom;" value="upload PRD files">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="150" as="sourcePoint" />
+            <mxPoint x="320" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-m-198" edge="1" parent="1" style="endArrow=openThin;endFill=1;html=1;fontSize=12;fontColor=#333333;strokeWidth=1;strokeColor=#4A4A4A;dashed=1;dashPattern=8 5;labelBackgroundColor=#ffffff;rounded=0;verticalAlign=bottom;" value="ok — processing">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="198" as="sourcePoint" />
+            <mxPoint x="120" y="198" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-m-258" edge="1" parent="1" style="endArrow=openThin;endFill=1;html=1;fontSize=12;fontColor=#333333;strokeWidth=1;strokeColor=#4A4A4A;dashed=1;dashPattern=8 5;labelBackgroundColor=#ffffff;rounded=0;verticalAlign=bottom;" value="files uploaded event">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="258" as="sourcePoint" />
+            <mxPoint x="520" y="258" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-m-318" edge="1" parent="1" style="endArrow=blockThin;endFill=1;html=1;fontSize=12;fontColor=#333333;strokeWidth=1;strokeColor=#4A4A4A;labelBackgroundColor=#ffffff;rounded=0;verticalAlign=bottom;" value="send files">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="318" as="sourcePoint" />
+            <mxPoint x="720" y="318" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-m-366" edge="1" parent="1" style="endArrow=openThin;endFill=1;html=1;fontSize=12;fontColor=#333333;strokeWidth=1;strokeColor=#4A4A4A;dashed=1;dashPattern=8 5;labelBackgroundColor=#ffffff;rounded=0;verticalAlign=bottom;" value="profile fields completed">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="366" as="sourcePoint" />
+            <mxPoint x="520" y="366" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-m-426" edge="1" parent="1" style="endArrow=openThin;endFill=1;html=1;fontSize=12;fontColor=#333333;strokeWidth=1;strokeColor=#4A4A4A;dashed=1;dashPattern=8 5;labelBackgroundColor=#ffffff;rounded=0;verticalAlign=bottom;" value="profile created event">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="426" as="sourcePoint" />
+            <mxPoint x="920" y="426" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-m-486" edge="1" parent="1" style="endArrow=blockThin;endFill=1;html=1;fontSize=12;fontColor=#333333;strokeWidth=1;strokeColor=#4A4A4A;labelBackgroundColor=#ffffff;rounded=0;verticalAlign=bottom;" value="invoke">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="486" as="sourcePoint" />
+            <mxPoint x="1120" y="486" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-m-534" edge="1" parent="1" style="endArrow=openThin;endFill=1;html=1;fontSize=12;fontColor=#333333;strokeWidth=1;strokeColor=#4A4A4A;dashed=1;dashPattern=8 5;labelBackgroundColor=#ffffff;rounded=0;verticalAlign=bottom;" value="ok received">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="534" as="sourcePoint" />
+            <mxPoint x="920" y="534" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-m-600" edge="1" parent="1" style="endArrow=blockThin;endFill=1;html=1;fontSize=12;fontColor=#333333;strokeWidth=1;strokeColor=#4A4A4A;labelBackgroundColor=#ffffff;rounded=0;verticalAlign=bottom;" value="apply clauses">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1190" y="600" />
+              <mxPoint x="1190" y="636" />
+            </Array>
+            <mxPoint x="1120" y="600" as="sourcePoint" />
+            <mxPoint x="1120" y="636" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-m-740" edge="1" parent="1" style="endArrow=blockThin;endFill=1;html=1;fontSize=12;fontColor=#333333;strokeWidth=1;strokeColor=#4A4A4A;labelBackgroundColor=#ffffff;rounded=0;verticalAlign=bottom;" value="clause decision">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="740" as="sourcePoint" />
+            <mxPoint x="1320" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-m-820" edge="1" parent="1" style="endArrow=blockThin;endFill=1;html=1;fontSize=12;fontColor=#333333;strokeWidth=1;strokeColor=#4A4A4A;labelBackgroundColor=#ffffff;rounded=0;verticalAlign=bottom;" value="final decision">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="820" as="sourcePoint" />
+            <mxPoint x="1320" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sq-m-880" edge="1" parent="1" style="endArrow=blockThin;endFill=1;html=1;fontSize=12;fontColor=#333333;strokeWidth=1;strokeColor=#4A4A4A;labelBackgroundColor=#ffffff;rounded=0;verticalAlign=bottom;" value="complete analysis">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1320" y="880" as="sourcePoint" />
+            <mxPoint x="1520" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Features" id="c22g9GRQVZRsOr_3PGV1">
+    <mxGraphModel dx="1665" dy="995" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="tC4KfFw1jkEA8pIF9RhP-0" />
+        <mxCell id="tC4KfFw1jkEA8pIF9RhP-1" parent="tC4KfFw1jkEA8pIF9RhP-0" />
+        <mxCell id="tC4KfFw1jkEA8pIF9RhP-2" parent="tC4KfFw1jkEA8pIF9RhP-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;fontColor=#333333;" value="C4 Level 1" vertex="1">
+          <mxGeometry height="36" width="700" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tC4KfFw1jkEA8pIF9RhP-3" parent="tC4KfFw1jkEA8pIF9RhP-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;fontColor=#666666;" value="Three people stand outside the system. The classification system is the one system." vertex="1">
+          <mxGeometry height="28" width="1100" x="40" y="70" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Uploader" c4Type="Person" c4Description="Brings the product write-up, the architecture notes, and the model or data descriptions." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="tC4KfFw1jkEA8pIF9RhP-4">
+          <mxCell parent="tC4KfFw1jkEA8pIF9RhP-1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];" vertex="1">
+            <mxGeometry height="180" width="220" x="160" y="140" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Reviewer" c4Type="Person" c4Description="Sees only open cases." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="tC4KfFw1jkEA8pIF9RhP-5">
+          <mxCell parent="tC4KfFw1jkEA8pIF9RhP-1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];" vertex="1">
+            <mxGeometry height="180" width="220" x="1100" y="140" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Classification system" c4Type="Software System" c4Description="Stores the files. Extracts a profile. Runs the procedure. Keeps the evidence. Shows the result. Does not file with a regulator. Does not ask the uploader to accept the label." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="tC4KfFw1jkEA8pIF9RhP-6">
+          <mxCell parent="tC4KfFw1jkEA8pIF9RhP-1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="200" width="760" x="360" y="460" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Clause maintainer" c4Type="Person" c4Description="Never sees a product file." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="tC4KfFw1jkEA8pIF9RhP-7">
+          <mxCell parent="tC4KfFw1jkEA8pIF9RhP-1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];" vertex="1">
+            <mxGeometry height="180" width="220" x="630" y="800" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Submits product documents. Reads the recorded result." label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="tC4KfFw1jkEA8pIF9RhP-8">
+          <mxCell edge="1" parent="tC4KfFw1jkEA8pIF9RhP-1" source="tC4KfFw1jkEA8pIF9RhP-4" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.22;entryY=0;entryDx=0;entryDy=0;" target="tC4KfFw1jkEA8pIF9RhP-6">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Confirms or overrides an open case only." label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="tC4KfFw1jkEA8pIF9RhP-9">
+          <mxCell edge="1" parent="tC4KfFw1jkEA8pIF9RhP-1" source="tC4KfFw1jkEA8pIF9RhP-5" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.78;entryY=0;entryDx=0;entryDy=0;" target="tC4KfFw1jkEA8pIF9RhP-6">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Publishes a clause-set version." label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="tC4KfFw1jkEA8pIF9RhP-10">
+          <mxCell edge="1" parent="tC4KfFw1jkEA8pIF9RhP-1" source="tC4KfFw1jkEA8pIF9RhP-7" style="endArrow=blockThin;html=1;fontSize=12;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="tC4KfFw1jkEA8pIF9RhP-6">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
